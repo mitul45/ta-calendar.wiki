@@ -1,4 +1,5 @@
+* Highlight current time
 * Functionality to mark things as done - use strikethrough
-* Clear input fields once tasks are added
 * Clear all button
+* Clear input fields once tasks are added
 * Update favicon :P
