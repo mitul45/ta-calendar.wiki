@@ -1,7 +1,7 @@
-* ~~Highlight current time~~
-* ~~Functionality to mark things as done - use strikethrough~~
-* ~~Clear input fields once tasks are added~~
-* ~~Update favicon :P~~
-* Clear all button
-* Logo not loading properly
-* Add task in place
+- [x] Highlight current time  
+- [x] Functionality to mark things as done - use strikethrough  
+- [x] Clear input fields once tasks are added  
+- [x] Update favicon :P  
+- [ ] Clear all button  
+- [ ] Logo not loading properly  
+- [ ] Add task in place  
