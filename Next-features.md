@@ -3,5 +3,6 @@
 - [x] Clear input fields once tasks are added  
 - [x] Update favicon :P  
 - [ ] Clear all button  
-- [ ] Logo not loading properly  
-- [ ] Add task in place  
+- [x] Logo not loading properly  
+- [x] Add task in place  
+- [ ] Settings to update start, end time
